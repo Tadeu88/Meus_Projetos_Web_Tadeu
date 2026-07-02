@@ -1,0 +1,10 @@
+.ronaldinhosoccer{
+            position: absolute;
+        }
+        .ticon{
+            width: 14rem;
+            transition: all 0.3s ease;
+        }
+        .ticon:hover{
+            opacity: 25%;
+        }
