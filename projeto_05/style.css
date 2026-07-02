@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Slab:wght@100..900&display=swap');
+    body{
+            background: linear-gradient(270deg, rgb(179, 192, 192), black);
+            margin: 0;
+        }
+        #cabeçalho{
+            padding: 1rem;
+            background: linear-gradient(45deg, rgb(59, 59, 59),black,rgb(39, 39, 39));
+            box-shadow: 0.1rem 0.1rem 0.5rem black;
+        }
+        h1{
+            text-align: center;
+            color: rgb(61, 90, 143);
+            font-size: 1.9rem;
+            text-decoration: underline;
+        }
+        h2{
+            text-align: center;
+            color: rgb(46, 74, 128);
+            font-size: 1.6rem;
+        }
+        h3{
+            font-size: 1rem;
+            text-align: center;
+            text-decoration: underline;
+        }
+        .subtitle{
+            text-decoration: underline;
+            font-size: 1rem;
+            text-shadow:  0.05rem 0.05rem rgb(128, 128, 128);
+        }
+        #video{
+            margin: 4rem 2rem;
+            display: flex;
+            flex-flow: row-reverse wrap;
+            position: absolute;
+            z-index: 1;
+        }
+        #subunibes{
+            text-decoration: underline;
+            font-size: 1rem;
+            color: crimson;
+            text-shadow:  0.05rem 0.05rem rgb(128, 128, 128);
+        }
+        #univid{
+            display: flex;
+            justify-content: center;
+            margin: -11.5rem -2rem 0rem;
+        }
+        #unimap{
+            display: flex;
+            justify-content: center;
+            margin: -18.8rem 30rem;
+        }
+        .menu{
+            height: 100%;
+            width: fit-content;
+            min-width: 11rem;
+            max-width: 11rem;
+            top: 0;
+            margin-bottom: 0;
+            background: linear-gradient(90deg, black, rgb(49, 49, 49));
+            padding-top: 1.5rem;
+            padding-bottom: 1rem;
+            text-align: center;
+            box-shadow: 0.1rem 0.1rem 0.5rem black;
+            position: fixed;
+        }
+        #pag{
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column;
+            padding: 1rem 0rem;
+        }
+        .pag{
+            padding: 0.5rem;
+            transition: all 0.3s ease;
+            text-shadow:  0.1rem 0.1rem 0.5rem black;
+        }
+        .pag:hover{
+            background: linear-gradient(45deg, rgb(34, 34, 34), rgb(83, 83, 83));
+            text-shadow:  0.1rem 0.1rem 1.5rem rgb(8, 0, 116);
+        }
+        #avatar{
+            width: 6rem;
+            height: 6rem;
+            border-radius: 50%;
+            border: 0.2rem dashed rgb(101, 110, 189);
+            box-shadow: 0.1rem 0.1rem 1rem rgb(190, 229, 236);
+        }
+        .linksm{
+            color: azure;
+        }
+        .linksm:hover{
+            color: rgb(35, 120, 199);
+        }
+        .linkc{
+            color: black;
+            text-decoration: none;
+        }
+        #content{
+            margin-left: 12rem;
+            display: flex;     
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        #ptcontent{
+            margin-left: 12rem;
+            display: flex;     
+            flex-flow: wrap column;
+            align-items: center;
+        }
+        p, li{
+            font-size: 0.9rem;
+            font-weight: bolder;
+        }
+        details{
+            padding: 1rem;
+        }
+        .card{
+            padding: 0.5rem;
+            background-color: rgb(201, 201, 201);
+            width: 20rem;
+            border-radius: 0 15% 0 0;
+            margin: 0.9rem;
+            box-shadow: 0.1rem 0.1rem 0.5rem black;
+            transition: all 0.3s ease;
+        }
+        .cicon{
+            padding: 1rem;
+            float: right;
+            width: 5rem;
+        }
+        .ycon{
+            padding: 0rem 0.6rem;
+            width: 1rem;
+        }
+        .card:hover{
+            transform: scale(1.08);
+        }
+        #card1{
+            background: linear-gradient(225deg, rgb(201, 201, 201), rgb(101, 110, 189), rgb(0, 0, 0));
+        }
+        #card2{
+             background: linear-gradient(225deg, rgb(190, 190, 190), rgb(90, 98, 168), rgb(0, 0, 0));
+        }
+        #card3{
+            background: linear-gradient(225deg, rgb(180, 180, 180), rgb(80, 88, 151), rgb(0, 0, 0));
+        }
+        #card4{
+            background: linear-gradient(225deg, rgb(170, 170, 170), rgb(72, 79, 134), rgb(0, 0, 0));
+            color: rgb(201, 201, 201);
+        }
+        #card5{
+            background: linear-gradient(225deg, rgb(160, 160, 160), rgb(61, 67, 109), rgb(0, 0, 0));
+            color: rgb(201, 201, 201);
+        }
+        #card6{
+            background: linear-gradient(225deg, rgb(151, 151, 151), rgb(51, 56, 92), rgb(0, 0, 0));
+            color: rgb(201, 201, 201);
+        }
+        #card7{
+            background: linear-gradient(225deg, rgb(141, 141, 141), rgb(41, 45, 73), rgb(0, 0, 0));
+            color: rgb(201, 201, 201);
+        }
+        #card8{
+            background: linear-gradient(225deg, rgb(131, 131, 131), rgb(31, 33, 54), rgb(0, 0, 0));
+            color: rgb(201, 201, 201);
+        }
+        #card9{
+            background: linear-gradient(225deg, rgb(121, 121, 121), rgb(20, 22, 36), rgb(0, 0, 0));
+            color: rgb(201, 201, 201);
+        }
+        .order{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .size{
+            color: rgb(79, 55, 214);
+            text-shadow: 0.1rem 0.1rem black;
+            font-size: 1.5rem;
+        }
+        footer{
+            font-family:"Chelsea Market", Arial, sans-serif;
+            justify-content: center;
+            height: fit-content;
+            width: 100%;
+            display: flex;
+            background-color: black;
+            color: azure;
+            box-shadow: 0.1rem 0.1rem 0.5rem black;
+            text-shadow:  0.05rem 0.05rem  crimson;
+            clear: both;
+        }

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <style>
+        @keyframes myanimation{
+            from {background-image: url("imagens_03/linuxbg.jpg"); opacity: 0%;}
+            to {background-image: url("imagens_03/linuxbg.jpg"); opacity: 100%;}
+        }
+        body {
+            background-image: url("imagens_03/linuxbg.jpg");
+            background-size: 100%;
+            animation-name: myanimation;
+            animation-duration: 7s;
+        }
+        table, td{
+            font-family: Arial, Helvetica, sans-serif;
+            color: #fff;
+            text-align: center;
+            border: 2px inset #fff;
+            border-spacing: 0cm;
+            width: 100%;
+        }
+         #penguin{
+            background-color: black;
+         }
+         #penguin:hover{
+            opacity: 80%;
+         }
+         .link:hover{
+            background-color: rgb(19, 19, 19);
+         }
+        a{
+            text-decoration: none;
+            color:#fff;
+        }
+        a:hover{
+            color: yellow;
+        }
+        h1{
+            font-size: 50px;
+        }
+        div{
+            overflow: auto;
+        }
+              
+    </style>
+    <meta name="author" content="Tadeu">
+    <meta name="description" content="Site feito no estilo tabela">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela</title>
+</head>
+<body>
+    <div>
+    <table>
+        <tr><td colspan="3"><h1>História do LINUX</h1></td>
+        <td id="penguin"><img src="https://raw.githubusercontent.com/maekind/tux-avatar-project/main/images/baby2.png" title="Linux baby" alt="ERRO DE IMAGEM"></td></tr> <!--Linux tux pinguim no td-->
+        <tr><td class="link"><a href="https://ubuntu.com/" target="_blank">Ubuntu</a></td> <!--link-->
+        <td class="link"><a href="https://www.opensuse.org/" target="_blank">OpenSUSE</a></td> <!--link-->
+        <td class="link"><a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux" target="_blank">Red Hat</a></td> <!--link-->
+        <td class="link"><a href="https://www.debian.org/index.pt.html" target="_blank">Debian</a></td></tr> <!--link-->
+        <tr><td colspan="4">    vazio linha 3   </td></tr>
+        <tr><td colspan="3" rowspan="3"><img src="imagens_03/linux2.webp" height="300px" width="100%" title="Sistemas Operacionais Linux" alt="ERRO DE IMAGEM"></td> <!--imagem dos SOs Linux-->
+        <td class="link"><a href="https://www.fedoraproject.org/" target="_blank">Fedora</a></td></tr> <!--link-->
+        <td class="link"><a href="https://archlinux.org/" target="_blank">Arch Linux</a></td></tr> <!--link-->
+        <td class="link"><a href="https://linuxmint.com/" target="_blank">Linux Mint  </a> </td></tr> <!--link-->
+        <tr><td colspan="4">    vazio linha 7    </td></tr>
+        <tr><td colspan="4">       vazio linha 8  </td></tr>
+        <tr><td colspan="4">     vazio linha 9   </td></tr>
+    </table>
+    </div>>
+</body>
+</html>
